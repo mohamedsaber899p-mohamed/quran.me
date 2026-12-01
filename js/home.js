@@ -17,7 +17,7 @@ export default async () => {
         let quran_verses_copy = document.getElementById("quran_verses_copy");
         let quran_verses_update = document.getElementById("quran_verses_update");
         let quran_verses_copy_notice = document.getElementById("quran_verses_copy_notice");
-        let Quran_Json = await loadJson("/files/json/quran.json");
+        let Quran_Json = await loadJson("/quran.me/files/json/quran.json");
         let Quran_Json_Random = Quran_Json[Math.floor(Math.random() * Quran_Json.length)];
         let Quran_Json_Random_Arr = Quran_Json_Random.array_verses[0][Math.floor(Math.random() * Quran_Json_Random.array_verses[0].length)];
 
@@ -49,7 +49,7 @@ export default async () => {
 
         quran_verses_update.onclick = async () => {
 
-            let Quran_Json = await loadJson("/files/json/quran.json");
+            let Quran_Json = await loadJson("/quran.me/files/json/quran.json");
             let Quran_Json_Random = Quran_Json[Math.floor(Math.random() * Quran_Json.length)];
             let Quran_Json_Random_Arr = Quran_Json_Random.array_verses[0][Math.floor(Math.random() * Quran_Json_Random.array_verses[0].length)];
 
@@ -69,7 +69,7 @@ export default async () => {
         let surah_random_audio = document.getElementById("surah_random_audio");
         let surah_random_name = document.getElementById("surah_random_name");
         let surah_random_update = document.getElementById("surah_random_update");
-        let Mp3quran = await loadJson("/files/json/mp3quran.json");
+        let Mp3quran = await loadJson("/quran.me/files/json/mp3quran.json");
         let Mp3quran_Random = Mp3quran[Math.floor(Math.random() * Mp3quran.length)];
         let Mp3quran_Audio_Random = Mp3quran_Random.audio[Math.floor(Math.random() * Mp3quran_Random.audio.length)];
 
@@ -78,7 +78,7 @@ export default async () => {
         surah_random_name.innerText = `سورة ${Mp3quran_Audio_Random.name}`;
 
         surah_random_update.onclick = async () => {
-            let Mp3quran = await loadJson("/files/json/mp3quran.json");
+            let Mp3quran = await loadJson("/quran.me/files/json/mp3quran.json");
             let Mp3quran_Random = Mp3quran[Math.floor(Math.random() * Mp3quran.length)];
             let Mp3quran_Audio_Random = Mp3quran_Random.audio[Math.floor(Math.random() * Mp3quran_Random.audio.length)];
 
@@ -99,7 +99,7 @@ export default async () => {
         let adhkar_random_notice = document.getElementById("adhkar_random_notice");
         let adhkar_random_copy = document.getElementById("adhkar_random_copy");
         let adhkar_random_update = document.getElementById("adhkar_random_update");
-        let Adhkar = await loadJson("/files/json/hisnmuslim.json");
+        let Adhkar = await loadJson("/quran.me/files/json/hisnmuslim.json");
         let Adhkar_Random = Adhkar[Math.floor(Math.random() * Adhkar.length)];
         let Adhkar_Audio_Random = Adhkar_Random.array[Math.floor(Math.random() * Adhkar_Random.array.length)];
 
@@ -132,7 +132,7 @@ export default async () => {
         }
 
         adhkar_random_update.onclick = async () => {
-            let Adhkar = await loadJson("/files/json/hisnmuslim.json");
+            let Adhkar = await loadJson("/quran.me/files/json/hisnmuslim.json");
             let Adhkar_Random = Adhkar[Math.floor(Math.random() * Adhkar.length)];
             let Adhkar_Audio_Random = Adhkar_Random.array[Math.floor(Math.random() * Adhkar_Random.array.length)];
 

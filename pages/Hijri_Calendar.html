@@ -10,17 +10,17 @@
     <meta property="og:type" content="article"> <!-- content="article" قم بتغييرها الى للمقالات -->
     <meta property="og:title" content="التاريخ الهجري - المصحف الإلكتروني"> <!-- عنوان الصفحه -->
     <meta property="og:site_name" content="المصحف الإلكتروني"> <!-- إسم الموقع -->
-    <meta property="og:image" content="/files/image/preview.png" /> <!-- صورة المعاينة للصفحة -->
+    <meta property="og:image" content="/quran.me/files/image/preview.png" /> <!-- صورة المعاينة للصفحة -->
     <meta property="og:description" content="التاريخ الهجري - صفحة تعرض تاريخ اليوم هجري وميلادي وتعرض آيات عشوائية مع تفسيرها ." /> <!-- وصف الصفحة -->
     <meta name="description" content="التاريخ الهجري - صفحة تعرض تاريخ اليوم هجري وميلادي وتعرض آيات عشوائية مع تفسيرها ." /> <!-- 2 وصف الصفحة -->
     <title>التاريخ الهجري - المصحف الإلكتروني</title> <!-- إسم الموقع -->
-    <link rel="stylesheet" href="/css/header.css"> <!-- ملف الإستايل لـ الهيدر -->
-    <link rel="stylesheet" href="/css/footer.css"> <!-- ملف الإستايل لـ الفوتر -->
-    <link rel="stylesheet" href="/css/font.css"> <!-- ملف إستايل | الخطوط  -->
-    <link rel="stylesheet" href="/css/var.css" id="var"> <!-- ملف متغيرات الـ الإستايل -->
-    <link rel="stylesheet" href="/css/main.css"> <!-- ملف الإستايل الأساسي -->
-    <link rel="stylesheet" href="/css/Hijri_Calendar.css">
-    <link rel="icon" href="/icon/e-quran-black.png" type="image/png"> <!-- ايقونة المتصفح -->
+    <link rel="stylesheet" href="/quran.me/css/header.css"> <!-- ملف الإستايل لـ الهيدر -->
+    <link rel="stylesheet" href="/quran.me/css/footer.css"> <!-- ملف الإستايل لـ الفوتر -->
+    <link rel="stylesheet" href="/quran.me/css/font.css"> <!-- ملف إستايل | الخطوط  -->
+    <link rel="stylesheet" href="/quran.me/css/var.css" id="var"> <!-- ملف متغيرات الـ الإستايل -->
+    <link rel="stylesheet" href="/quran.me/css/main.css"> <!-- ملف الإستايل الأساسي -->
+    <link rel="stylesheet" href="/quran.me/css/Hijri_Calendar.css">
+    <link rel="icon" href="/quran.me/icon/e-quran-black.png" type="image/png"> <!-- ايقونة المتصفح -->
 </head>
 
 <body>
@@ -98,9 +98,9 @@
 
 </body>
 
-<script src="/js/moment/moment-with-locales.min.js"></script>
-<script src="/js/moment/moment-hijri.js"></script>
-<script type="module" src="/js/main.js"></script> <!-- ملف الجافاسكربت الرئيسي -->
+<script src="/quran.me/js/moment/moment-with-locales.min.js"></script>
+<script src="/quran.me/js/moment/moment-hijri.js"></script>
+<script type="module" src="/quran.me/js/main.js"></script> <!-- ملف الجافاسكربت الرئيسي -->
 
 <script type="module">
     let Calendar_number = document.getElementById('Calendar_number');
@@ -119,7 +119,7 @@
     let Hijri_Number = moment().locale('ar-SA').format('iD');
     let Gregorian = moment().locale('en').format('YYYY MMMM D');
     let time = moment().locale('ar-SA').format('h:mm:ss a');
-    let response = await fetch("/files/json/tafseerMouaser.json");
+    let response = await fetch("/quran.me/files/json/tafseerMouaser.json");
     let json = await response?.json();
     let json_Random = json[Math.floor(Math.random() * json.length)];
 
